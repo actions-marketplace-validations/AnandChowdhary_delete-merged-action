@@ -42,7 +42,7 @@
     "@actions/core": "^1.2.4",
     "@actions/github": "^4.0.0",
     "@octokit/webhooks": "^7.11.0",
-    "minimatch": "^3.0.4"
+    "minimatch": "^11.0.27"
   },
   "jest": {
     "roots": [
